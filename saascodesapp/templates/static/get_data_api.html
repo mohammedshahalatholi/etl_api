@@ -1,0 +1,23 @@
+
+
+<h1>Data from API</h1>
+{% if data.error %}
+    <p>Error: {{ data.error }}</p>
+{% else %}
+
+
+    <table border="1">
+        <tr>
+            <th>Item Name</th>
+            <th>Price</th>
+            <th>Rating</th>
+        </tr>
+        {% for item in products %}
+        <tr>
+            <td>{{ item.0 }}</td>
+            <td>{{ item.1 }}</td>
+            <td>{{ item.2 }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+{% endif %}

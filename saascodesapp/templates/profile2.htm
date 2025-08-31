@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mohammed Shahal | Premium Minimal Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+        :root {
+            --primary: #202040;
+            --accent: #82aaff;
+            --bg-main: #f8fafc;
+            --bg-card: #fff;
+            --border: #ececec;
+            --text-main: #232344;
+            --text-muted: #8a8aad;
+        }
+        body {
+            margin: 0;
+            font-family: 'Inter', Arial, sans-serif;
+            background: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.72;
+        }
+        .container {
+            max-width: 860px;
+            margin: 38px auto;
+            background: var(--bg-card);
+            border-radius: 16px;
+            box-shadow: 0 4px 44px #eaeaea23;
+            padding: 0 32px 32px 32px;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            padding: 38px 0 26px 0;
+            border-bottom: 1.5px solid var(--border);
+        }
+        .profile-img {
+            width: 88px;
+            height: 88px;
+            border-radius: 50%;
+            object-fit: cover;
+            background: #edeef1;
+            border: 2.5px solid #fff;
+            box-shadow: 0 2px 14px #e4e9ff58;
+        }
+        .intro h1 {
+            margin: 0;
+            font-size: 2.1em;
+            color: var(--primary);
+            letter-spacing: 0.7px;
+            font-weight: 600;
+        }
+        .intro .roles {
+            color: var(--accent);
+            font-size: 1.06em;
+            margin: 8px 0 12px 0;
+        }
+        .contact {
+            margin-top: 4px;
+            font-size: 0.97em;
+            color: var(--text-muted);
+        }
+        .contact a { color: var(--accent); text-decoration: none; margin-right: 12px; }
+        .download-btn {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 10px 24px;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 7px;
+            font-size: 1em;
+            text-decoration: none;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            box-shadow: 0 2px 12px #8881bc10;
+            transition: background .18s;
+        }
+        .download-btn:hover {
+            background: var(--accent);
+            color: #fff;
+        }
+        nav {
+            display: flex;
+            justify-content: flex-end;
+            gap: 24px;
+            margin-top: 28px;
+            margin-bottom: 24px;
+        }
+        nav a {
+            color: var(--primary);
+            font-size: 1.03em;
+            font-weight: 600;
+            text-decoration: none;
+            opacity: 0.9;
+            border-bottom: 2px solid transparent;
+            transition: border, color 0.17s;
+        }
+        nav a:hover {
+            color: var(--accent);
+            border-bottom: 2px solid var(--accent);
+        }
+        section {
+            margin: 44px 0;
+            padding: 0;
+        }
+        h2 {
+            font-size: 1.28em;
+            color: var(--primary);
+            font-weight: 600;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 5px;
+            margin-bottom: 12px;
+            letter-spacing: 0.1em;
+        }
+        ul, .skills-list, .awards, .interests {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        li { margin-bottom: 6px; }
+        .skills-list, .awards, .interests {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+            margin-top: 5px;
+        }
+        .skills-list li, .awards li, .interests li {
+            background: #f3f3fa;
+            border-radius: 8px;
+            padding: 7px 13px;
+            font-size: 1em;
+        }
+        .project-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+            gap: 24px;
+        }
+        .project-card {
+            background: var(--bg-main);
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            padding: 16px 14px;
+            min-height: 110px;
+        }
+        .project-title {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 1.06em;
+        }
+        .project-tech { color: var(--accent); font-size: 0.96em; font-style: italic; }
+        .project-img {
+            width: 100%; height: 78px;
+            border-radius: 7px;
+            object-fit: cover;
+            margin: 0 0 7px 0;
+            background: #ebedf4;
+        }
+        @media (max-width: 700px) {
+            .container { padding: 0 1px 18px 1px; }
+            header { flex-direction: column; align-items: flex-start; gap: 15px; }
+            nav { flex-direction: column; gap: 10px; align-items: flex-end; }
+            section { margin: 29px 0; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <img src="profile.jpg" alt="Mohammed Shahal Photo" class="profile-img">
+        <div class="intro">
+            <h1>Mohammed Shahal</h1>
+            <div class="roles">Software Developer &middot; System Engineer</div>
+            <div class="contact">
+                <span>mohammedshahalcalicut@gmail.com</span>
+                <span>+91 8129164899</span>
+                <a href="#" target="_blank">GitHub</a>
+                <a href="#" target="_blank">LinkedIn</a>
+            </div>
+            <a href="Mohammed_Shahal_CV_spn.pdf" class="download-btn" download="Mohammed_Shahal_Resume.pdf">Download Resume</a>
+        </div>
+    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#awards">Awards</a>
+        <a href="#interests">Interests</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Passionate software developer and system engineer, with a drive for continuous learning in software development, data analysis, and cybersecurity. Dedicated to delivering innovative solutions and collaborating to reach new heights in technology.
+        </p>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <div>
+            <strong>TCS (Client: JPMorgan Chase)</strong>  
+            <em>Software Developer &middot; Kochi, Kerala &middot; Sep 2021 - Present</em>
+            <ul>
+                <li>Developed backend solutions in Python and C for system logs, performance monitoring, and insights.</li>
+                <li>Built ETL pipelines and automated QA for large-scale data workflows using Python and SQL.</li>
+                <li>Optimized SQL queries for integrity and accuracy.</li>
+                <li>Automated deployments and configuration via UNIX shell scripting.</li>
+                <li>Collaborated in Agile teams with GIT, JIRA, LoadRunner, and JMeter.</li>
+            </ul>
+        </div>
+        <div style="margin-top:16px;">
+            <strong>Freelance</strong>  
+            <em>Calicut &middot; Jun 2019 - Jun 2021</em>
+            <ul>
+                <li>Developed a scalable online learning platform (Python/Django).</li>
+                <li>Created Employee Tracking Application (Flask, Java, OpenCV).</li>
+                <li>Performed data analysis with Python (pandas, NumPy).</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-list">
+            <div class="project-card">
+                <div class="project-title">App Automation for Testing</div>
+                <div class="project-tech">Python, C, JMeter, LoadRunner</div>
+                <div>Automated test scripting and load tests for system reliability.</div>
+            </div>
+            <div class="project-card">
+                <div class="project-title">Eduland Learning Platform</div>
+                <div class="project-tech">Python, Django</div>
+                <div>Online learning app with authentication, dashboard, and assignments.</div>
+            </div>
+            <div class="project-card">
+                <div class="project-title">Employee Tracking App</div>
+                <div class="project-tech">Java, Python(Flask), Android</div>
+                <div>Real-time tracking and attendance using image processing and mobile.</div>
+            </div>
+            <div class="project-card">
+                <div class="project-title">E-commerce Application</div>
+                <div class="project-tech">JavaScript (Node.js, Express.js)</div>
+                <div>Scalable e-commerce backend with catalog and user authentication.</div>
+            </div>
+            <div class="project-card">
+                <div class="project-title">Saascodes Service Application</div>
+                <div class="project-tech">Python, Django</div>
+                <div>Consultant-client marketplace managed via Django admin.</div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+            <li>Python</li>
+            <li>C</li>
+            <li>JavaScript</li>
+            <li>Django</li>
+            <li>Flask</li>
+            <li>pandas</li>
+            <li>NumPy</li>
+            <li>SQL</li>
+            <li>MongoDB</li>
+            <li>Git</li>
+            <li>JIRA</li>
+            <li>LoadRunner</li>
+            <li>Power BI</li>
+            <li>VS Code</li>
+            <li>JMeter</li>
+            <li>Jupyter Notebook</li>
+        </ul>
+    </section>
+
+    <section id="awards">
+        <h2>Honors & Awards</h2>
+        <ul class="awards">
+            <li>On the Spot Award (TCS)</li>
+            <li>Service & Commitment Award (TCS)</li>
+            <li>WordPress Community Award</li>
+        </ul>
+    </section>
+
+    <section id="interests">
+        <h2>Hobbies & Interests</h2>
+        <ul class="interests">
+            <li>Project Creation & Tech Blogging</li>
+            <li>Market Analysis</li>
+            <li>Cybersecurity & Ethical Hacking</li>
+            <li>Traveling & Photography</li>
+            <li>Lifelong Learning</li>
+        </ul>
+    </section>
+</div>
+</body>
+</html>

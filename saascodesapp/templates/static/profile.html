@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mohammed Shahal | Professional Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f6f9; margin: 0; }
+        .container { max-width: 900px; margin: 48px auto; background: #fff; border-radius: 10px; box-shadow: 0 0 18px #e2e6ea; padding: 40px; }
+        header { border-bottom: 2px solid #e8eaf6; padding-bottom: 28px; margin-bottom: 40px; }
+        h1 { margin: 0; color: #283593; }
+        .roles { font-size: 1.2em; color: #43537a; margin-bottom: 6px; }
+        .contact span { margin-right: 24px; display: inline-block; }
+        section { margin-bottom: 38px; }
+        h2 { color: #1a237e; border-bottom: 1px solid #e3e5ea; padding-bottom: 4px; }
+        ul, .skills, .awards, .interests { margin: 0; padding: 0; list-style: none; }
+        li { line-height: 1.7; }
+        .project-table { width: 100%; border-collapse: collapse; margin-top: 18px; }
+        .project-table th, .project-table td { border: 1px solid #dde1e7; padding: 8px 12px; text-align: left; }
+        .project-table th { background: #f5f7fa; }
+        .skills-list, .tools-list, .awards, .interests { margin-top: 10px; columns: 2 180px; }
+        .skills-list li, .tools-list li, .awards li, .interests li { margin-bottom: 4px; }
+        a { color: #1976d2; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        @media (max-width:700px) {
+            .container { padding: 18px; }
+            .project-table th, .project-table td { font-size: 0.97em; }
+            .skills-list, .tools-list, .awards, .interests { columns: 1; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Mohammed Shahal</h1>
+        <div class="roles">Software Developer &bull; System Engineer</div>
+        <div class="contact">
+            <span>Email: mohammedshahalcalicut@gmail.com</span>
+            <span>Phone: +91 8129164899</span>
+            <span>
+                <a href="#" target="_blank">GitHub</a> |
+                <a href="#" target="_blank">LinkedIn</a>
+            </span>
+        </div>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>
+            A passionate software developer and system engineer dedicated to continuous learning in software development, data analysis, and cybersecurity.
+            Motivated to apply technical skills, collaborate on impactful projects, and stay at the forefront of emerging technologies for both personal and organizational growth.
+        </p>
+    </section>
+
+    <section>
+        <h2>Experience</h2>
+        <div>
+            <strong>TCS (Client: JPMorgan Chase)</strong> <br>
+            <em>Software Developer &mdash; Kochi, Kerala | Sep 2021 - Present</em>
+            <ul>
+                <li>Developed backend solutions in Python and C for system log processing and performance monitoring.</li>
+                <li>Built ETL pipelines with Python and SQL for automated data extraction, transformation, and loading.</li>
+                <li>Optimized SQL queries to enhance data validation and integrity.</li>
+                <li>Wrote test cases and performed QA validations for business logic and data accuracy.</li>
+                <li>Automated deployments and managed secure server configurations using UNIX shell scripting and remote tools.</li>
+                <li>Conducted system scalability testing via JMeter and LoadRunner.</li>
+                <li>Worked in agile teams with Git and JIRA.</li>
+            </ul>
+        </div>
+        <div style="margin-top:20px;">
+            <strong>Freelance</strong> <br>
+            <em>Calicut | Jun 2019 - Jun 2021</em>
+            <ul>
+                <li>Performed data analysis with Python (pandas, NumPy).</li>
+                <li>Developed an Employee Tracking App (Python/Flask, Java).</li>
+                <li>Built a scalable online learning platform (Python, Django).</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <p>
+            <strong>IHRD, Calicut University</strong> (Calicut, Kerala) <br>
+            Bachelor of Computer Science, 2021
+        </p>
+    </section>
+
+    <section>
+        <h2>Projects &amp; Open Source</h2>
+        <table class="project-table">
+            <tr>
+                <th>Project</th>
+                <th>Technologies</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>App Automation for Testing</td>
+                <td>Python, C, JMeter, LoadRunner</td>
+                <td>Automated test scripts and load tests for backend validation and process efficiency.</td>
+            </tr>
+            <tr>
+                <td>Server Configuration Automation</td>
+                <td>Bash, PowerShell, Shell Command</td>
+                <td>Automated server setup and admin tasks for system reliability and scalability.</td>
+            </tr>
+            <tr>
+                <td><a href="#">Eduland Learning App</a></td>
+                <td>Python, Django</td>
+                <td>Full-featured online learning platform with authentication, dashboard, and course management.</td>
+            </tr>
+            <tr>
+                <td><a href="#">Employee Tracking App</a></td>
+                <td>Java, Python/Flask</td>
+                <td>Real-time employee tracking and facial recognition with a mobile check-in interface.</td>
+            </tr>
+            <tr>
+                <td><a href="#">E-commerce Application</a></td>
+                <td>JavaScript (Node.js, Express.js)</td>
+                <td>Backend for dynamic e-commerce platform with user authentication and product catalog.</td>
+            </tr>
+            <tr>
+                <td><a href="#">Saascodes Service Application</a></td>
+                <td>Python, Django</td>
+                <td>Marketplace for consulting services with management through Django admin.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Technical Skills</h2>
+        <div>
+            <strong>Programming Languages:</strong>
+            <ul class="skills-list">
+                <li>Python</li>
+                <li>C</li>
+                <li>JavaScript</li>
+            </ul>
+            <strong>Frameworks/Libraries:</strong>
+            <ul class="skills-list">
+                <li>Django</li>
+                <li>Flask</li>
+                <li>pandas</li>
+                <li>NumPy</li>
+            </ul>
+            <strong>Databases:</strong>
+            <ul class="skills-list">
+                <li>SQL</li>
+                <li>MongoDB</li>
+            </ul>
+            <strong>Tools/Platforms:</strong>
+            <ul class="tools-list">
+                <li>Git</li>
+                <li>JIRA</li>
+                <li>LoadRunner</li>
+                <li>Power BI</li>
+                <li>VS Code</li>
+                <li>JMeter</li>
+                <li>Jupyter Notebook</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Honors &amp; Awards</h2>
+        <ul class="awards">
+            <li>On the Spot Award (TCS)</li>
+            <li>Service &amp; Commitment Award (TCS)</li>
+            <li>WordPress Community Award</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Hobbies &amp; Interests</h2>
+        <ul class="interests">
+            <li>Project creation and tech blogging</li>
+            <li>Market analysis</li>
+            <li>Cybersecurity &amp; ethical hacking</li>
+            <li>Traveling &amp; photography</li>
+            <li>Lifelong learning</li>
+        </ul>
+    </section>
+</div>
+</body>
+</html>
